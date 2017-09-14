@@ -6,4 +6,4 @@ This site is opened to public contributions. It is an attempt to collect and org
 
 * [Governance](https://github.com/tezoscommunity/wiki/wiki/governance)
 * [Tezos Tunes](https://github.com/tezoscommunity/wiki/wiki/tezostunes)
-* [Other Tezos Ressources](https://github.com/tezoscommunity/wiki/wiki/tezosressources)
+* [Other Tezos ressources](https://github.com/tezoscommunity/wiki/wiki/tezosressources)
