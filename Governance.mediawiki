@@ -24,13 +24,13 @@ So, it’s just us having fun at trying something. And I invite you to the adven
 
 2. Aligned Interest Block. Working as a cohesive and well governed group, Legacy attempts to steer governance by presenting a coherent block of vote on issues. 
 
-== <br>Purpose  ==
+== Purpose  ==
 
 1. Establish a community commons that facilitates governance, debate, exchange of ideas, encouragement and socialization; <br>2. Possibility of forming of joint venture (DAO) among members because of elevated trust and history. 
 
 <br> 
 
-== Qualification<br>  ==
+== Qualification  ==
 
 To belong to TezosLegacy as a full Legacy Member, members must have established their holdings on the Tezos Network Genesis Block, certifiable by signing a message using<br>the private key of the wallet contributing to crowd contribution in July 2017, Tezos Year 0 (XTZ:0x0000);<br> 
 
@@ -44,7 +44,7 @@ A provisional vetting using Tezos Agora suffices for Bootstrap.
 
 <br> 
 
-== Code of Conduct<br>  ==
+== Code of Conduct  ==
 
 No Elitism, No Discrimination; Respect and always Respectful Disagreement; No Disparagement; Never Ever Ad-Hominem Attacks; Must Participate (dormant and look-only accounts will revert to R-Only access automatically,<br>and then be removed by automated sweep.) &nbsp;Legacy Members may voluntarily suspend account to prevent loss by sweep. &nbsp;Freedom of Expression, of Conscience shall be respected.<br> 
 
@@ -56,7 +56,7 @@ Signal of community dis-satisfaction by a member declaring to another “&lt;Ali
 
 <br> 
 
-== Administration<br>  ==
+== Administration  ==
 
 Rotating Admins (3) and Rotating Moderators (3), all chosen by random lots from membership roll, for N-Block tenures. 
 
