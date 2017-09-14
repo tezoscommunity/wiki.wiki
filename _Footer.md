@@ -1,1 +1,1 @@
-_This site is not affiliated to Tezos or the Tezos foundation._
+_This site is not affiliated with Tezos or the Tezos foundation._
