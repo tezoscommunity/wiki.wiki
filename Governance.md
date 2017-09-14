@@ -1,8 +1,8 @@
 (TezosRFC-000 Version B, 05Sep17; Supersedes Version A, 02Sep17 by Zero-Hour-Zulu) 
 
-= TezosLegacy Room, Bootstrap Founding Charter  =
+#  TezosLegacy Room, Bootstrap Founding Charter 
 
-====  ====Test
+====  ====
 
 We wish to create a chat room/discussion area where &nbsp;:<br>1. Members are verified contributors (Genesis Block); others join after a brief period of read-only access<br>2. Members agree to conduct themselves by adhering to the values of the Charter. 
 
