@@ -62,11 +62,11 @@ Rotating Admins (3) and Rotating Moderators (3), all chosen by random lots from 
 
 The purpose of randomization is the prevention of favoritism, stranded interests and corruption by tenure, and to show a high regard for all Members as suitable to be trusted. 
 
-== <br>Nexus of the Governance<br>  ==
+== Nexus of the Governance ==
 
 The nexus of governance should be hosted in open source and not be owned or controlled by anyone. It should be considered the Open Commons. 
 
-== <br>Conflict of Interest  ==
+== Conflict of Interest  ==
 
 Members acting on behalf of TezosLegacy (such as Admin/Moderation or mirror hosting) shall, &nbsp;in the event of a conflict of interest,<br>either recuse themselves from action and ask the community for a replacement, or act in the best interest of the community. 
 
@@ -78,7 +78,7 @@ External commercial activity or attempt at gain while participating in governanc
 
 Any property or gain arising from governance (such as establishment of domain names or &nbsp;marks or rights or keys or passwords) shall be held in trust for the entire benefit of the Community, and shall<br>not accrue to any individual or other organization, and shall be surrendered on demand of the &nbsp;community by general acclaim or vote. 
 
-== <br>Renunciation of Cult &amp; Factions  ==
+== Renunciation of Cult &amp; Factions  ==
 
 We shall not let arise among us in Governance a cult of personality, persona or locus of control through pressure, undue influence or usurpation by guile, charisma and charm. 
 
