@@ -1,4 +1,7 @@
-* [Official Tezos Web site](https://www.tezos.com)
+* [Official Tezos Web Site](https://www.tezos.com)
 * [Tezos Foundation](https://www.tezos.ch)
-* [Help](http://www.tezos.help/)
-* Community : https://riot.im/app/#/room/#tezos:matrix.org
+* [Tezos Help](http://www.tezos.help/)
+* [Tezos Main Hub](https://riot.im/app/#/room/#tezos:matrix.org)
+* [TezosTrader](https://riot.im/app/#/room/#tezostrader:matrix.org)
+* [TezosMedia](https://riot.im/app/#/room/#tezosmedia:matrix.org)
+* [TezosDev](https://riot.im/app/#/room/#freenode_#tezos:matrix.org)
