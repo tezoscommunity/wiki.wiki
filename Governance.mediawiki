@@ -20,7 +20,7 @@ So, it’s just us having fun at trying something. And I invite you to the adven
 
 == Motivation  ==
 
-1. We aim to create a community with a high level of trust based on shared history,vision and commitment; Governance and debates may fracture the community and Legacy attempts to provide a social proving<br>ground to be heard and to socialize solutions to difficult problems; 
+1. We aim to create a community with a high level of mutual trust among members based on shared history, vision, and commitment. Governance and debates may fracture the Tezos community, and Legacy attempts to provide a social proving<br>ground to be heard and to socialize solutions to difficult problems; 
 
 2. Aligned Interest Block. Working as a cohesive and well governed group, Legacy attempts to steer governance by presenting a coherent block of vote on issues. 
 
