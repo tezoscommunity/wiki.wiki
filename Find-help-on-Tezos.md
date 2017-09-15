@@ -5,3 +5,4 @@
 * [TezosTrader](https://riot.im/app/#/room/#tezostrader:matrix.org)
 * [TezosMedia](https://riot.im/app/#/room/#tezosmedia:matrix.org)
 * [TezosDev](https://riot.im/app/#/room/#freenode_#tezos:matrix.org)
+* [TezosCommunity](https://forums.tezos.community/)
