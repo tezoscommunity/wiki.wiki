@@ -9,7 +9,7 @@ Sometimes, I wear multiple hats.  I'm a music producer, song writer, and audio e
 ========================================
 
 ## ## ## Caveat:  
-I am not the only one here.  You are here reading this.  If you (or know of anyone) produce great music and want to volunteer your tracks to be considered by the Tezos Community, inquire here or on the official communication channels (RIOT, Discord, Reddit, Twitter, etc.) @kustommike on RIOT or Discord (chat apps, free download on App store). 
+I am not the only one here.  You are here reading this.  If you are (or know of anyone) producing great music and want to volunteer your tracks to be considered by the Tezos Community, inquire here or on the official communication channels (RIOT, Discord, Reddit, Twitter, etc.) @kustommike on RIOT or Discord (chat apps, free download on App store). 
 
 ========================================
 ==============================================================================
