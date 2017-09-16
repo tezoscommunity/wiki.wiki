@@ -6,35 +6,33 @@
 
 We wish to create a chat room/discussion area where &nbsp;:<br>1. Members are verified contributors (Genesis Block); others join after a brief period of read-only access<br>2. Members agree to conduct themselves by adhering to the values of the Charter. 
 
-Why bother? Any RIOT channel could do. No. Having vetted and KNOWN committed members, and having them adhere to a code of conduct creates a high level of trust and respect, an optimal environment<br>for governance discussion. 
+Why bother? Any RIOT channel could do. No. Having vetted and KNOWN committed members, and having them adhere to a code of conduct creates a high level of mutual trust and respect, an optimal environment for governance discussion. 
 
-What we are about to do is a PoC, an experiment, to see if we can work as a community to govern a small and trivial thing, to see what it will be like to govern the Tezos Blockchain after Genesis. If we are successful, we will have created a governing nexus of high trust and respect, and it will bode well for a resilient and successful Tezos. 
+What we are about to do is a PoC, an experiment, to see if we can work as a community to govern a small instance of consensus making, to see in other words what it will be like to govern the Tezos Blockchain after Genesis. If we are successful, we will have created a governing nexus of high trust and respect, and it will bode well for a resilient and successful Tezos. 
 
-Many people around the world will be watching if it is possible to do on-chain governance, not just form a technical viewpoint, but also, socially; can it really work with such diverse and distributed members across cultures and time zones, and widely varying personalities, capacities and merit on the DSM-V spectrum. 
+Many people around the world will be watching if it is possible to do on-chain governance, not just from a technical viewpoint, but also socially. Can it really work with such diverse and distributed members across cultures and time zones, and widely varying personalities, capacities, and talents? 
 
 At some point, if Tezos is wildly successful, people will begin to wonder if they can put their entire community onto Blockchain governance. At that point, something very political happens. 
 
-If building TezosLegacy fails, let’s just have a laugh and try something else. &nbsp;It’s not required; it does not need to be done; no one needs to join. 
-
-So, it’s just us having fun at trying something. And I invite you to the adventure.<br> 
+We invite you to the adventure.<br> 
 
 == Motivation  ==
 
-1. Debating/Adjudicating Ground. We aim to create a community with a high level of mutual trust among members based on shared history, vision, and commitment to the fundamental values informing the Tezos Commonwealth. Governance and debates may fracture the Tezos community, and Legacy means to provide a debating/adjudicating ground and to socialize thereby well though-out solutions to difficult problems; 
+1. A Debating/Adjudicating Ground. We aim to create a community with a high level of mutual trust among members based on shared history, vision, and commitment to the fundamental values informing the Tezos Commonwealth. Governance and debates may fracture the Tezos community, and Legacy means to provide a debating/adjudicating ground and to socialize thereby well though-out solutions to difficult problems; 
 
-2. Aligned Interest Block. Working as a cohesive and well-governed group, Legacy means to steer governance in the most opportune directions by presenting a coherent block of votes on relevant issues. The basic utilitarian strategy at the heart of Legacy's decision-making is summarized in the dictum: "act on collective opportunity, govern on mutual solidarity."
+2. An Aligned Interest Block. Working as a cohesive and well-governed group, Legacy means to steer governance in the most opportune directions by presenting a coherent block of votes on relevant issues. The basic utilitarian strategy at the heart of Legacy's decision-making is summarized in the dictum: "act on collective opportunity, govern on mutual solidarity."
 
 == Purpose  ==
 
-1. Legacy's purpose is to establish a community commons that facilitates governance, debate, exchange of ideas, encouragement to peers, and socialization; 
+1. Legacy's purpose is to establish a community commons that facilitates governance, debate, exchange of ideas, encouragement to peers, and socialization. Essential to this purpose is a consensus-centric identity management infrastructure (see Qualification and Membership Accession) implementing individual privacy and, at once, consolidating mutual trust; 
 
-2. Moreover, because of elevated mutual trust and shared common history among its members, Legacy is open to the possibility of their forming of joint ventures (DAOs). 
+2. Because of its members' elevated mutual trust as well as shared, common history, Legacy is open to the possibility of its members forming joint ventures (DAOs). 
 
 <br> 
 
 == Qualification  ==
 
-To belong to TezosLegacy as a full Legacy Member, members must have established their holdings on the Tezos Network Genesis Block, certifiable by signing a message using<br>the private key of the wallet contributing to crowd contribution in July 2017, Tezos Year 0 (XTZ:0x0000);<br> 
+To belong to TezosLegacy as a full Legacy Member, members must have established their holdings on the Tezos Network Genesis Block, certifiable by signing a message using the private key of the wallet contributing to crowd contribution in July 2017, Tezos Year 0 (XTZ:0x0000);<br> 
 
 A provisional vetting using Tezos Agora suffices for Bootstrap. 
 
@@ -42,7 +40,7 @@ A provisional vetting using Tezos Agora suffices for Bootstrap.
 
 == Membership Accession  ==
 
-1. Proof of signature; <br>2. Genesis Legacy Members will signal flair with special badges;<br>3. Everyone welcome with Guest R-Only access for 30 days, and then RW for 30 days following, and then may petition Legacy Members for nomination within the RW 30 days. Failure in petition results in reversion<br>to R-Only;<br>4. Anyone may be nominated by 3 Legacy Members for full membership. (R-Only access for Nominated Members for 30 days, with full RW access after 30 days.);<br>5. Members certify that even though they may have contributed from multiple wallet signatures, they will create only a single TezosLegacy Room account. 
+1. Proof of signature; <br>2. Genesis Legacy Members will signal flair with special badges;<br>3. Everyone welcome with Guest R-Only access for 30 days, and then RW for 30 days following, and then may petition Legacy Members for nomination within the RW 30 days. Failure in petition results in reversion<br>to R-Only;<br>4. Anyone may be nominated by 3 Legacy Members for full membership. (R-Only access for Nominated Members for 30 days, with full RW access after 30 days.);<br>5. Members certify that even though they may have contributed from multiple wallet signatures, they will create only a single TezosLegacy Room account; they will, moreover, consistently adhere to the consensus-centric identity that uniquely defines them as Legacy's members, and never barter or share this identity with unauthorized participants. 
 
 <br> 
 
