@@ -7,4 +7,4 @@ This site is opened to public contributions. It is an attempt to collect and org
 * [Governance](https://github.com/tezoscommunity/wiki/wiki/governance)
 * [Other Tezos ressources](https://github.com/tezoscommunity/wiki/wiki/tezosressources)
 
-Miscellaneous project : * [Tezos Tunes](https://github.com/tezoscommunity/wiki/wiki/tezostunes)
+Miscellaneous project : [Tezos Tunes](https://github.com/tezoscommunity/wiki/wiki/tezostunes)
