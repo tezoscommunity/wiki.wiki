@@ -1,4 +1,4 @@
-# Requirements for a Governance Platform
+## Requirements for a Governance Platform
 
 1. Open Source. Not owned or controlled by anyone but the community as a whole. Non-commercial.
 
@@ -27,8 +27,34 @@
 
 10. Full logging of history of chats/posts.
 
-# Alternatives  : 
-Open source forums
-- https://open.vanillaforums.com/ (test ongoing)
+## Possible tools : 
+
+### Open source forums
+
+***
+
+https://open.vanillaforums.com/ (test ongoing)
+(GNU, GPL2)
+https://github.com/vanilla/vanilla
+17,000+ commits, 79 releases, 2+ years
+
+Open source version of Cloud hosting solution
+
+* Featureset : Basic forum features are available. More advanced features can be added as extension (basic voting, etc. ).
+* Project Maturity : 
+* Extendability (technical) : 
+
+***
+
 - http://flarum.org/ (test ongoing)
+(Open Source - MIT Licence)
+https://github.com/flarum/core
+2000+ commits, 7 releases, 2+ years
+
+***
+
+- https://una.io/
+(Open Source - MIT Licence)
+https://github.com/unaio/una
+4000+ commits, 21 releases, 5+ years
 
