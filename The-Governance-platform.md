@@ -31,7 +31,7 @@
 
 
 ***
-###Vanilla Forums
+### Vanilla Forums
 https://open.vanillaforums.com/ (test ongoing)
 (GNU, GPL2)
 https://github.com/vanilla/vanilla
@@ -44,21 +44,21 @@ Open source version of Cloud hosting solution
 * Extendability (technical) : 
 
 ***
-###Flarum
+### Flarum
 http://flarum.org/ (test ongoing)
 (Open Source - MIT Licence)
 https://github.com/flarum/core
 2000+ commits, 7 releases, 2+ years
 
 ***
-###Una
+### Una
 https://una.io/
 (Open Source - MIT Licence)
 https://github.com/unaio/una
 4000+ commits, 21 releases, 5+ years
 
 ***
-###Mattermost
+### Mattermost
 https://about.mattermost.com/
 (Open Source - MIT Licence)
 https://github.com/mattermost/mattermost-server
