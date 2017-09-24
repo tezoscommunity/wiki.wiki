@@ -58,3 +58,10 @@ https://github.com/flarum/core
 https://github.com/unaio/una
 4000+ commits, 21 releases, 5+ years
 
+***
+
+- https://about.mattermost.com/
+(Open Source - MIT Licence)
+https://github.com/mattermost/mattermost-server
+9000+ commits, 76 releases, 2+ years
+Open source Slack
