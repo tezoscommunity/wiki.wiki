@@ -1,4 +1,4 @@
-Requirements for a Governance Platform
+# Requirements for a Governance Platform
 
 1. Open Source. Not owned or controlled by anyone but the community as a whole. Non-commercial.
 
@@ -26,3 +26,9 @@ Requirements for a Governance Platform
 9. ModLog/Bot/BotModerator ?
 
 10. Full logging of history of chats/posts.
+
+# Alternatives  : 
+Open source forums
+- https://open.vanillaforums.com/ (test ongoing)
+- http://flarum.org/ (test ongoing)
+
